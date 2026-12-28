@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build & Test outputs
+out/
+out-test/
+release/
+
+# OS & Logs
+.DS_Store
+*.log
+
+# Dual-AI handoff scratchpads (excluded so git rollback won't erase task/report)
+CURRENT_TASK.md
+LAST_REPORT.md
+
+# Local Claude Code personal settings
+.claude/settings.local.json
+
+# Local Antigravity per-dialog sync cache
+.agents/.sync-state.json
+
+# Generated read-only code hygiene report
+CODE_HYGIENE_REPORT.md
+
+# Temporary blind-UX screenshots (readable by sandboxed subagent, cleaned after check)
+.tmp-ux-blind/
+
+# Save-quota delegation backups & markers
+.handoff-backup/

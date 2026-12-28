@@ -1,0 +1,31 @@
+{
+  "name": "ai-collab-planner",
+  "productName": "AI Collab Planner",
+  "displayName": "AI Collab Planner",
+  "description": "面向人机协作等待间隙的独立桌面工作台：规划态支持待办池/待办主题（📥/🗂）与跨任务分拣；发出进入等待期支持就地升格对话与贴 Session ID；支持将沉寂/完结对话框归档收进底部抽屉，释放左栏活跃空间并随时还原。",
+  "version": "0.42.3",
+  "author": "leooo",
+  "license": "MIT",
+  "main": "./out/desktop/main.js",
+  "scripts": {
+    "compile": "tsc -p ./",
+    "compile:test": "tsc -p tsconfig.test.json",
+    "watch": "tsc -watch -p ./",
+    "app": "npm run compile && electron out/desktop/main.js",
+    "build:mac": "node scripts/build-mac-app.mjs",
+    "test:unit": "npm run compile:test && node --test out-test/test/unit/*.test.js",
+    "test:only": "npm run compile:test && node --test --test-name-pattern",
+    "test:desktop": "npm run compile:test && node --test --test-concurrency=3 out-test/test/unit/desktop.test.js out-test/test/ui/*.e2e.test.js",
+    "test": "npm run compile:test && node --test --test-concurrency=3 out-test/test/unit/*.test.js out-test/test/ui/*.test.js",
+    "check": "npm run compile && npm test",
+    "hygiene": "knip --reporter compact"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "@types/node": "^20.11.0",
+    "electron": "^45.4.1",
+    "knip": "^6.49.0",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.4.0"
+  }
+}

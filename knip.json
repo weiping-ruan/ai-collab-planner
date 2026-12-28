@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/desktop/main.ts",
+    "src/desktop/preload.ts",
+    "scripts/**/*.mjs",
+    "test/**/*.ts"
+  ],
+  "project": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "scripts/**/*.mjs"
+  ],
+  "ignoreExportsUsedInFile": true,
+  "ignoreBinaries": [
+    "sips",
+    "iconutil"
+  ]
+}
